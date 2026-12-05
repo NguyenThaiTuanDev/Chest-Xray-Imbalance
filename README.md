@@ -27,7 +27,7 @@ Nghiên cứu tập trung vào bài toán phân lớp đa nhãn trên ảnh X-qu
 | Giảng viên hướng dẫn | TS. Hồ Quốc Dũng |
 | Đơn vị | Đại học Huế |
 | Khoa | Kỹ thuật và Công nghệ |
-| Bộ môn | Khoa học dữ liệu |
+| Bộ môn | Khoa học dữ liệu & Trí tuệ nhân tạo |
 | Năm thực hiện | 2026 |
 
 ## 2. Mục tiêu nghiên cứu
